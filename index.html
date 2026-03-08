@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeHer - Women Safety & Empowerment</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+    
+    <!-- Particles Background -->
+    <canvas id="particles-bg"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">
+            <i class="fa-solid fa-shield-heart"></i> SafeHer
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#helpline">Helplines</a></li>
+            <li><a href="#tips">Safety Tips</a></li>
+            <li><a href="#report">Report</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="nav-fake-call-btn" class="nav-btn btn-action btn-action-green">
+                <i class="fa-solid fa-phone"></i> Fake Call
+            </button>
+            <button id="nav-emergency-btn" class="nav-btn btn-action btn-action-red">
+                <i class="fa-solid fa-bell"></i> SOS Alert
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="womens-day-badge">🌸 Happy Women's Day 🌸</div>
+            <h1>Empower. Protect. <span class="gradient-text">Thrive.</span></h1>
+            <p class="hero-subtitle">Every woman deserves to feel safe, respected, and empowered. Let's build a world where safety is a right, not a privilege.</p>
+            <div class="hero-buttons">
+                <div class="secondary-actions">
+                    <button id="main-fake-call-btn" class="btn-action btn-action-green">
+                        <i class="fa-solid fa-phone"></i> Fake Call
+                    </button>
+                    <button id="main-emergency-btn" class="btn-action btn-action-red">
+                        <i class="fa-solid fa-triangle-exclamation"></i> Send Emergency Alert
+                    </button>
+                    <button id="share-location-btn" class="btn-action">
+                        <i class="fa-solid fa-location-dot"></i> Share Location
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="glow-circle"></div>
+            <img src="assets/hero_image.png" alt="Women Empowerment and Safety" class="hero-image">
+        </div>
+    </section>
+
+    <!-- Moving Helpline Ticker -->
+    <div class="helpline-ticker">
+        <div class="ticker-content">
+            📞 Women Helpline: 1091 &nbsp;&nbsp; | &nbsp;&nbsp; 🚨 Police: 112 &nbsp;&nbsp; | &nbsp;&nbsp; 🚑 Ambulance: 108 &nbsp;&nbsp; | &nbsp;&nbsp; 🛡️ Domestic Abuse: 181 &nbsp;&nbsp; | &nbsp;&nbsp; 📞 Women Helpline: 1091 &nbsp;&nbsp; | &nbsp;&nbsp; 🚨 Police: 112
+        </div>
+    </div>
+
+    <!-- Emergency Helpline Section -->
+    <section id="helpline" class="section">
+        <div class="section-header">
+            <h2><i class="fa-solid fa-phone-volume"></i> Emergency Helplines</h2>
+            <p>Save these numbers. Help is just a call away.</p>
+        </div>
+        <div class="grid-container cards-3">
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-person-dress"></i></div>
+                <h3>Women Helpline</h3>
+                <div class="number">1091</div>
+                <p>24/7 National toll-free number for women in distress.</p>
+                <a href="tel:1091" class="call-btn">Call Now</a>
+            </div>
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-taxi"></i></div>
+                <h3>Police / Emergency</h3>
+                <div class="number">112</div>
+                <p>Pan-India single emergency response number.</p>
+                <a href="tel:112" class="call-btn">Call Now</a>
+            </div>
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-house-chimney-crack"></i></div>
+                <h3>Domestic Abuse</h3>
+                <div class="number">181</div>
+                <p>Abhayam Helpline for domestic violence & abuse.</p>
+                <a href="tel:181" class="call-btn">Call Now</a>
+            </div>
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-truck-medical"></i></div>
+                <h3>Ambulance</h3>
+                <div class="number">108</div>
+                <p>National emergency number for medical assistance.</p>
+                <a href="tel:108" class="call-btn">Call Now</a>
+            </div>
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-handcuffs"></i></div>
+                <h3>Anti-Stalking / Harassment</h3>
+                <div class="number">1090</div>
+                <p>Women Power Line (WPL) directly managed by police.</p>
+                <a href="tel:1090" class="call-btn">Call Now</a>
+            </div>
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-child"></i></div>
+                <h3>Childline</h3>
+                <div class="number">1098</div>
+                <p>Toll-free emergency phone service for children & minors in need.</p>
+                <a href="tel:1098" class="call-btn">Call Now</a>
+            </div>
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>Cyber Crime</h3>
+                <div class="number">1930</div>
+                <p>National helpline for reporting cyber crimes and online harassment.</p>
+                <a href="tel:1930" class="call-btn">Call Now</a>
+            </div>
+            <div class="glass-card helpline-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-building-shield"></i></div>
+                <h3>NCW Women Helpline</h3>
+                <div class="number">7827170170</div>
+                <p>National Commission for Women (NCW) dedicated helpline.</p>
+                <a href="tel:7827170170" class="call-btn">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Motivation / Ideas Section -->
+    <section class="motivation-section section">
+        <div class="motivation-content">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <h2>"A woman is the full circle. Within her is the power to create, nurture and transform."</h2>
+            <p>- Diane Mariechild</p>
+            <div class="ideas-grid">
+                <div class="idea-item">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <div>
+                        <strong>Create a Safety Network</strong>
+                        <p>Share your live location with 3 trusted contacts when traveling alone.</p>
+                    </div>
+                </div>
+                <div class="idea-item">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <div>
+                        <strong>Trust Your Instincts</strong>
+                        <p>If a situation feels wrong, it probably is. Don't hesitate to leave or ask for help.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Tips Section -->
+    <section id="tips" class="section">
+        <div class="section-header">
+            <h2><i class="fa-solid fa-list-check"></i> Essential Safety Tips</h2>
+            <p>Knowledge and awareness are your best defense.</p>
+        </div>
+        <div class="grid-container cards-4">
+            <div class="glass-card tip-card">
+                <div class="tip-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <h4>Share Location</h4>
+                <p>Always share your live tracking with a family member or friend when taking a cab.</p>
+            </div>
+            <div class="glass-card tip-card">
+                <div class="tip-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                <h4>SOS Shortcuts</h4>
+                <p>Set up emergency SOS shortcuts on your phone (usually pressing power button 3-5 times).</p>
+            </div>
+            <div class="glass-card tip-card">
+                <div class="tip-icon"><i class="fa-solid fa-eye"></i></div>
+                <h4>Stay Alert</h4>
+                <p>Avoid being engrossed in your phone or wearing earphones in isolated areas.</p>
+            </div>
+            <div class="glass-card tip-card">
+                <div class="tip-icon"><i class="fa-solid fa-hand-fist"></i></div>
+                <h4>Self-Defense</h4>
+                <p>Carry pepper spray and learn basic self-defense moves like aiming for sensitive spots.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Self-Defense Videos Section -->
+    <section id="self-defense" class="section">
+        <div class="section-header">
+            <h2><i class="fa-solid fa-person-running"></i> Self-Defense Tutorials</h2>
+            <p>Empower yourself with basic physical defense techniques to escape dangerous situations.</p>
+        </div>
+        <div class="grid-container cards-2">
+            <div class="glass-card video-card">
+                <div class="video-wrapper">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/KVpxP3ZZtAc?si=0wNkqn4f4U_eWlW6" title="5 Self-Defense Moves Every Woman Should Know" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <h3>5 Essential Moves</h3>
+                <p>Learn the five most effective strikes and escapes to instantly create distance from an attacker.</p>
+            </div>
+            <div class="glass-card video-card">
+                <div class="video-wrapper">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/T7aNSRoDCmg?si=FIfmUcwFXXfON538" title="Basic Self-Defense for Women" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <h3>Escaping Grabs & Holds</h3>
+                <p>Step-by-step breakdown on how to easily break free from wrist grabs, bear hugs, and chokes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Report Unsafe Area Form -->
+    <section id="report" class="section report-section">
+        <div class="glass-card form-container">
+            <div class="form-header">
+                <h2><i class="fa-solid fa-triangle-exclamation" style="color:#ff3366;"></i> Report Unsafe Area</h2>
+                <p>Help others stay safe. Report poorly lit areas, harassment hotspots, or unsafe zones anonymously.</p>
+            </div>
+            <form id="report-form">
+                <div class="input-group">
+                    <label for="location">Location / Landmark <span class="required">*</span></label>
+                    <input type="text" id="location" placeholder="e.g., Central Park near 5th Avenue" required>
+                </div>
+                <div class="input-group">
+                    <label for="issue">Type of Issue <span class="required">*</span></label>
+                    <select id="issue" required>
+                        <option value="" disabled selected>Select an issue...</option>
+                        <option value="Poor Lighting">Poor Lighting / No Streetlights</option>
+                        <option value="Harassment">Harassment / Eve-teasing Hotspot</option>
+                        <option value="Isolated">Isolated / Deserted Area</option>
+                        <option value="Stalking">Persistent Stalking Activity</option>
+                        <option value="Cyber">Cyber Crime / Online Threats</option>
+                        <option value="Substance">Substance Abuse in Public Area</option>
+                        <option value="Other">Other Safety Concern</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="details">Additional Details (Optional)</label>
+                    <textarea id="details" rows="4" placeholder="Describe why this area feels unsafe..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Report Anonymously</button>
+            </form>
+            <!-- Success Message overlay -->
+            <div id="form-success" class="success-overlay hidden">
+                <div class="success-content">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h3>Report Submitted Successfully</h3>
+                    <p>Thank you for contributing to women's safety in your community.</p>
+                    <button id="close-success" class="btn-secondary mt-3">Close</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo"><i class="fa-solid fa-shield-heart"></i> SafeHer</div>
+            <p>Empowering women with safety, awareness, and solidarity.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+            <p class="copyright">© 2026 SafeHer. All Rights Reserved. Built for Women's Day.</p>
+        </div>
+    </footer>
+
+    <!-- SOS Alert Modal -->
+    <div id="sos-modal" class="modal-overlay hidden">
+        <div class="sos-modal-content">
+            <div class="sos-icon-pulse"><i class="fa-solid fa-tower-broadcast"></i></div>
+            <h2>🚨 Emergency Alert Sent!</h2>
+            <p>Your live location and distress signal have been sent to your Trusted Contacts and local responding units.</p>
+            <div class="progress-bar"><div class="progress"></div></div>
+            <button id="cancel-sos" class="btn-secondary">Cancel False Alarm (<span id="countdown">10</span>s)</button>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden">
+        <i class="fa-solid fa-info-circle"></i> <span id="toast-message">Notification</span>
+    </div>
+
+    <!-- Fake Phone Call Modal -->
+    <div id="fake-call-modal" class="modal-overlay full-screen hidden">
+        <div class="fake-call-screen">
+            <div class="caller-info">
+                <h2 id="caller-name">Dad (Emergency)</h2>
+                <p>Mobile: +91 98765 43210</p>
+                <p class="call-status">Incoming call...</p>
+            </div>
+            
+            <div class="call-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            
+            <div class="call-actions">
+                <button id="decline-call" class="call-btn-circle decline">
+                    <i class="fa-solid fa-phone-slash"></i>
+                </button>
+                <button id="accept-call" class="call-btn-circle accept">
+                    <i class="fa-solid fa-phone"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Active Call Screen (Hidden initially) -->
+        <div id="active-call-screen" class="fake-call-screen hidden">
+            <div class="caller-info">
+                <h2>Dad (Emergency)</h2>
+                <p id="call-timer">00:00</p>
+            </div>
+            
+            <div class="call-avatar">
+                <img src="https://ui-avatars.com/api/?name=Dad&background=random" alt="Avatar">
+            </div>
+            
+            <div class="active-call-controls">
+                <button class="call-control-btn"><i class="fa-solid fa-microphone-slash"></i><br>Mute</button>
+                <button class="call-control-btn"><i class="fa-solid fa-border-all"></i><br>Keypad</button>
+                <button class="call-control-btn"><i class="fa-solid fa-volume-high"></i><br>Speaker</button>
+            </div>
+            
+            <div class="call-actions active-state">
+                <button id="end-active-call" class="call-btn-circle decline">
+                    <i class="fa-solid fa-phone-slash"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
